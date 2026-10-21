@@ -4,46 +4,49 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>DLine-Code - Home</title>
-    <link rel="shortcut icon" href="Imagens/favicon_io/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css">
-    <link rel="stylesheet" href="estilos/index.css">
-    <link rel="stylesheet" href="estilos/media-queries.css">
-
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
+
 <body>
     <header>
             <nav>
+                <div>
                     <a href="/" aria-label="Página inicial">
-                        <img id="logo-nav" src="Imagens/Logo.png" alt="Dline-Code">
+                        <img src="Imagens/Logo.png" alt="Dline-Code">
                     </a>
+                </div>
                 <div class="nav-direita">
-                    <button onclick="clickMenu()" aria-label="Abrir menu">
-                        <img id="burguer" src="icones/menu-01.svg" alt="" >
+                    <button type="button" onclick="clickMenu()" aria-label="Abrir menu">
+                        <img src="icones/menu-01.svg" alt="" >
                     </button>
                     <ul id="items">
                         <li><a href="#">Início</a></li>
                         <li><a href="#">Cursos</a></li>
                         <li><a href="#">Contactos</a></li>
                     </ul>
-                    <a id="area-do-aluno" href="#">
+                </div>
+                <div>
+                    <button id="area-do-aluno">
                         <img src="icones/users-02.svg" alt="Area do aluno">
                         <p>Area do aluno</p>
-                    </a>
+                    </button>
                 </div>
             </nav>
             <div class="header-conteudo">
                 <div>
                     <div id="header-text">
-                        <h1>Comece <span>hoje mesmo</span> a sua carreira de amanhã<span aria-hidden="true">🚀</span></h1>
+                        <h1>Comece <span>hoje mesmo</span> a sua carreira de amanhã🚀</h1>
                         <p>
                             Faça parte da plataforma que prepara você com os melhores cursos de programação de Angola
                         </p>
                     </div>
                     <div id="header-inscricao" >
-                        <a id="inscreva-se" href="#">
+                        <button>
                             <img src="icones/arrow-up-right.svg" alt="">
                             Inscreva-se já
-                        </a>
+                        </button>
                     </div>
                 </div>
                 <img id="header-image" src="Imagens/imagem1.png" alt="Estudante a programar">
@@ -51,8 +54,8 @@
     </header>
     <main>
         <section class="cursos-grid">
-            <h2 id="melhores-cursos">Os melhores cursos de programação</h2>
-            <figure class="figure">
+            <h2>Os melhores cursos de programação</h2>
+            <figure>
                 <img src="Imagens/imagem 2.png" alt="Curso de HTML e CSS">
                 <img src="Imagens/logo_html_css.png" alt="Logo HTML5 & CSS#">
                 <div class="logo-legenda">
@@ -73,7 +76,7 @@
                 <h2>Lógica de Programação</h2>
                 <h4>03 semanas</h4>
                 <a class="saiba-mais" href="curso-logica-programação">
-                    Saiba mais
+                    <span>Saiba mais</span>
                     <img src="icones/arrow-right.svg" alt="">
                 </a>
             </figure>
@@ -113,7 +116,7 @@
         </section>
         <section class="vantagens">
             <div class="vantagens-texto">
-                <p class="eyebrow">Por que escolher a Dline-Code</p>
+                <p id="vantagens-destacado">Por que escolher a Dline-Code</p>
                 <h2>Com a Dline-Code você tem as melhores vantagens</h2>
                 <ul>
                     <li>
@@ -138,36 +141,72 @@
                     </li>
                 </ul>
             </div>
-            <img id="img-escolher-dline" src="Imagens/imagem7.jpeg" alt="aluno">
-        </section>
-        <section>
-            <h2>O que os estudantes falam</h2>
-            <blockquote>
-                <p>Love the simplicity of the service and the prompt customer support. We can't imagine working without it.</p>
-                <footer>
-                    <img src="Imagens/avatar10_adobe.png" alt="">
-                    <p class="nome">Keely Williams</p>
-                    <p class="cargo">Head of Design, Layers</p>
-                    <div class="estrelas" aria-label="Avaliação de 5 de 5 estrelas">
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                        <i class="fa-solid fa-star"></i>
-                    </div>
-                </footer>
-            </blockquote>
-            <div class="carrossel-pontos">
-                <span class="ponto ativo"></span>
-                <span class="ponto"></span>
-                <span class="ponto"></span>
+            <div class="vantagens-img">
+                <img  src="Imagens/image7.5.png" alt="aluno">
+                <img src="Imagens/computer-dynamic-gradient.png" alt="">
+                <img src="Imagens/imagem_7.1.png" alt="">
+                <img src="Imagens/imagem_7.2.png" alt="">
             </div>
         </section>
-        <section id="faq-section">
-            <p id="eyebrow">Support</p>
+        <section class="depoimentos" aria-roledescription="carrossel" aria-label="Depoimentos de estudantes">
+            <h2>O que os estudantes falam</h2>
+            <p>Love the simplicity of the service and the prompt customer support. We can't imagine working without it.</p>
+            <div class="carrossel">
+                <blockquote>
+                    <footer>
+                        <img src="Imagens/avatar10_adobe.png" alt="">
+                        <p class="nome">Keely Williams</p>
+                        <p class="cargo">Head of Design, Layers</p>
+                        <div class="estrelas" role="img" aria-label="Avaliação de 5 em 5 estrelas">
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        </div>
+                    </footer>
+                </blockquote>
+        
+                <blockquote>
+                    <footer>
+                        <img src="Imagens/avatar3.png" alt="">
+                        <p class="nome">Serena Burro</p>
+                        <p class="cargo">Head of IT</p>
+                        <div class="estrelas" role="img" aria-label="Avaliação de 5 em 5 estrelas">
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        </div>
+                    </footer>
+                </blockquote>
+                <blockquote>
+                    <footer>
+                        <img src="Imagens/avatar2.png" alt="">
+                        <p class="nome">Inteligente Damasco</p>
+                        <p class="cargo">Head of Sales</p>
+                        <div class="estrelas" role="img" aria-label="Avaliação de 5 em 5 estrelas">
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                            <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        </div>
+                    </footer>
+                </blockquote>
+            </div>
+            <div class="carrossel-pontos">
+                <button type="button" class="ponto ativo" aria-label="Depoimento 1" aria-current="true"></button>
+                <button type="button" class="ponto" aria-label="Depoimento 2"></button>
+                <button type="button" class="ponto" aria-label="Depoimento 3"></button>
+            </div>
+        </section>
+        <section class="faq-section">
+            <h3>Support</h3>
             <h2>Perguntas frequentes</h2>
-            <p class="faq-intro">Everything you need to know about the product and billing. Can't find the answer you're looking for? Please chat to our team.</p>
-            <ul class="faq-lista">
+            <p>Everything you need to know about the product and billing. Can't find the answer you're looking for? Please chat to our team.</p>
+            <ul>
                 <li class="faq-item">
                     <button class="faq-pergunta" onclick="toggleFaq(this)">
                         <h3>Is there a free trial available?</h3>
@@ -220,9 +259,9 @@
         </section>
         <section class="contacto">
             <h3>Possui alguma dúvida?</h3>
-            <form action="">
+            <form>
                 <label for="nome">Nome</label>
-                <input id="nome" type="text" name="nome">
+                <input type="text" name="nome">
 
                 <label for="telefone">Telefone</label>
                 <input type="tel" name="telefone" id="telefone">
@@ -236,19 +275,19 @@
                 <label for="mensagem">Sua mensagem</label>
                 <textarea name="mensagem" id="mensagem"></textarea>
 
-                <button>Enviar sua Mensagem</button>
+                <button>Enviar mensagem</button>
             </form>
         </section>
         <section class="morada">
-            <div class="mapa">
-                <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d7660.697898727735!2d13.252815992458226!3d-8.824831478148043!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-PT!2spt!4v1789927559614!5m2!1spt-PT!2spt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            <div>
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3942.5923807770937!2d13.246649799999998!3d-8.8243086!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1a51f3cbc57e8ce7%3A0x2f4f861c202a76b1!2sIMIL%20-%20Instituto%20M%C3%A9dio%20Industrial%20de%20Luanda!5e0!3m2!1spt-PT!2spt!4v1791203759150!5m2!1spt-PT!2spt" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
             </div>
             <div class="morada-info">
                 <h2>Endereço</h2>
                 <address>
-                    Luanda, Município de Luanda,
-                    Distrito Urbano do Rangel
-                    Bairro Largo do Soweto
+                    Luanda, Município de Luanda, <br>
+                    Distrito Urbano do Rangel <br>
+                    Bairro Largo do Soweto <br>
                     Rua e Casa s/nº 310
                 </address>
             </div>
@@ -266,7 +305,10 @@
                 <img src="Imagens/avatar5.jpg" alt="">
             </div>
             <p class="contador">Mais de 400 alunos formados</p>
-        </div>    
+        </div> 
+        <div>
+            <img src="Imagens/imagem 8.png" alt="">
+        </div>   
         </section>
     </main>
     <footer>
@@ -276,17 +318,16 @@
                 <div class="footer-linha">
                     <img src="icones/marker-pin-04.svg" alt="">
                     <address>
-                        Luanda, Município de Luanda, Distrito Urbano do Rangel
-                        Bairro Largo do Soweto
+                        Luanda, Município de Luanda, <br> Distrito Urbano do Rangel <br>
+                        Bairro Largo do Soweto <br>
                         Rua e Casa s/nº 310
 
-                        <a href="https://maps.google.com/..." target="_blank" rel="noopener noreferrer" class="ver-mapa">
+                        <a href="https://www.google.com/maps/search/?api=1&query=IMIL+Instituto+M%C3%A9dio+Industrial+de+Luanda%2C+-8.8243086%2C13.2466498" target="_blank" rel="noopener noreferrer" class="ver-mapa">
                             <img src="icones/map-02.svg" alt="">
                             Ver no mapa
                         </a>
                     </address>
                 </div>
-                
             </div>
             <div class="footer-bloco">
                 <h3>Contatos</h3>
@@ -318,14 +359,14 @@
                     </li>
                 </ul>
             </div>
-    
             <div class="footer-bloco">
                 <h3>Funcionamento</h3>
                 <div class="footer-linha">
                     <img src="icones/marker-pin-04.svg" alt="">
                     <p>
-                        Luanda, Município de Luanda, Distrito Urbano do Rangel
-                        Bairro Largo do Soweto
+                        Luanda, Município de Luanda, <br>
+                        Distrito Urbano do Rangel <br>
+                        Bairro Largo do Soweto <br>
                         Rua e Casa s/nº 310
                     </p>
                 </div>
@@ -347,24 +388,9 @@
                 </a>
                 <p>Copyright 2026 - Dline-Code</p>
             </div>
-    
+
             <p class="footer-credito">Design feito com ❤ pela Amaaazing</p>
         </section>
     </footer>
-    <script>
-        function clickMenu() {
-            if (items.style.display == 'block') {
-                items.style.display = 'none'
-            } else {
-                items.style.display = 'block'
-            }
-        }
-
-
-        function toggleFaq(botao) {
-            const item = botao.closest('.faq-item');
-            item.classList.toggle('aberto');
-        }
-    </script>
 </body>
 </html>
